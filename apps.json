@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "slug": "1001-apps",
+    "name": "1001 Apps",
+    "tagline": "The showcase site for every app in the 1001 Apps challenge.",
+    "description": "A static site that lists every app I build on the way to 1001. Each app has its own shareable link. Adding a new app means adding one entry to apps.json.",
+    "icon": "🚀",
+    "image": "",
+    "tags": ["web", "meta"],
+    "url": "https://hvu791993.github.io/1001apps-web/",
+    "source": "https://github.com/hvu791993/1001apps-web",
+    "date": "2026-12-01"
+  }
+]

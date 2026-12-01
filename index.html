@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1001 Apps</title>
+  <meta name="description" content="One person, 1001 apps. Browse, try and share every app in the challenge.">
+  <meta property="og:title" content="1001 Apps">
+  <meta property="og:description" content="One person, 1001 apps. Browse, try and share every app in the challenge.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <h1>1001 <span>Apps</span></h1>
+      <p class="lead">One person. 1001 apps. Every one of them is here to try and share.</p>
+      <div class="progress" aria-label="Progress">
+        <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+        <p class="progress-text"><strong id="count">0</strong> / 1001 apps shipped</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="toolbar">
+      <input type="search" id="search" placeholder="Search apps…" aria-label="Search apps">
+      <select id="sort" aria-label="Sort">
+        <option value="newest">Newest first</option>
+        <option value="oldest">Oldest first</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </div>
+    <div class="tags" id="tags"></div>
+    <p class="empty" id="empty" hidden>No apps match your search.</p>
+    <section class="grid" id="grid"></section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>Built one app at a time. <a href="https://github.com/hvu791993/1001apps-web">Source on GitHub</a></p>
+  </footer>
+
+  <dialog id="detail">
+    <article class="detail">
+      <button class="close" id="close" aria-label="Close">×</button>
+      <div id="detail-body"></div>
+    </article>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
